@@ -1,3 +1,4 @@
+export const HOME_HTML = `
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -184,27 +185,27 @@
     <div class="container">
       <h2 class="section-title">Latest <span>Articles</span></h2>
       <div class="articles-grid">
-        <a href="/fdm-printing/placeholder-fdm-1" class="article-card">
+        <a href="/fdm-printing/nozzle-temp-calibration-pressure-advance" class="article-card">
           <div class="card-img" style="background:linear-gradient(135deg,#f97316 0%,#1e293b 100%)"></div>
           <div class="card-body"><span class="card-cat">FDM Printing</span><h3>Getting Perfect First Layers Every Time</h3></div>
         </a>
-        <a href="/resin-printing/placeholder-resin-1" class="article-card">
+        <a href="/resin-printing/resin-wash-residue-fluorescent-tracer" class="article-card">
           <div class="card-img" style="background:linear-gradient(135deg,#06b6d4 0%,#1e293b 100%)"></div>
           <div class="card-body"><span class="card-cat">Resin Printing</span><h3>Choosing the Right Resin for Miniatures</h3></div>
         </a>
-        <a href="/filaments/placeholder-filaments-1" class="article-card">
+        <a href="/filaments/abs-acetone-vapor-bath-voc-emission-levels" class="article-card">
           <div class="card-img" style="background:linear-gradient(135deg,#f97316 0%,#06b6d4 100%)"></div>
           <div class="card-body"><span class="card-cat">Filaments</span><h3>PETG vs PLA: A Practical Comparison</h3></div>
         </a>
-        <a href="/slicer-software/placeholder-slicer-1" class="article-card">
+        <a href="/slicer-software/klipper-input-shaping-slicing-constraints" class="article-card">
           <div class="card-img" style="background:linear-gradient(135deg,#1e293b 0%,#06b6d4 100%)"></div>
           <div class="card-body"><span class="card-cat">Slicer &amp; Software</span><h3>PrusaSlicer Advanced Settings Guide</h3></div>
         </a>
-        <a href="/3d-modeling/placeholder-modeling-1" class="article-card">
+        <a href="/3d-modeling/fusion360-cam-wall-thickness-toolpath" class="article-card">
           <div class="card-img" style="background:linear-gradient(135deg,#06b6d4 0%,#f97316 100%)"></div>
           <div class="card-body"><span class="card-cat">3D Modeling</span><h3>Fusion 360 for 3D Printing Beginners</h3></div>
         </a>
-        <a href="/printer-reviews/placeholder-reviews-1" class="article-card">
+        <a href="/printer-reviews/prusa-mk4-door-flex-chamber-stability" class="article-card">
           <div class="card-img" style="background:linear-gradient(135deg,#1e293b 0%,#f97316 100%)"></div>
           <div class="card-body"><span class="card-cat">Printer Reviews</span><h3>Best Budget FDM Printers Under $300</h3></div>
         </a>
@@ -315,4 +316,4 @@
     </div>
   </footer>
 </body>
-</html>
+</html>`;
