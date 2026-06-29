@@ -11,11 +11,11 @@ export const HOME_HTML = `
   <meta property="og:description" content="Expert guides, reviews, and tutorials for FDM, resin, and industrial 3D printing.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://layercraftlog.com">
-  <meta property="og:image" content="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/og-image-wp2lrwMVD7vyruZwY6gYZSLTsIoWes.png">
+  <meta property="og:image" content="https://s.alicdn.com/@sc02/kf/Ab6d3fa49678a4e33ae92a53990ac58afU.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LayerCraftLog — Your 3D Printing Resource Hub">
   <meta name="twitter:description" content="Expert guides, reviews, and tutorials for FDM, resin, and industrial 3D printing.">
-  <meta name="twitter:image" content="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/og-image-wp2lrwMVD7vyruZwY6gYZSLTsIoWes.png">
+  <meta name="twitter:image" content="https://s.alicdn.com/@sc02/kf/Ab6d3fa49678a4e33ae92a53990ac58afU.jpg">
   <link rel="canonical" href="https://layercraftlog.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -134,7 +134,7 @@ export const HOME_HTML = `
       <a href="/fdm-printing" class="cta-btn">Explore Guides</a>
     </div>
     <div class="container">
-      <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/hero-KY45F6qAkMIodhHQWMDVhkx93Px9YE.png" alt="3D printer creating intricate object" class="hero-img" width="900" height="506">
+      <img src="https://s.alicdn.com/@sc02/kf/A359375b0c6e5453e8ba142df8fef679c8.jpg" alt="3D printer creating intricate object" class="hero-img" width="900" height="506">
     </div>
   </section>
 
@@ -154,27 +154,27 @@ export const HOME_HTML = `
       <h2 class="section-title">Explore <span>Topics</span></h2>
       <div class="topics-grid">
         <a href="/fdm-printing" class="topic-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/fdm-printing-MJwmpDfNlXo9vdF91decMTHIYZHRsc.png" alt="FDM Printing" width="400" height="180">
+          <img src="https://s.alicdn.com/@sc02/kf/Ab94a5a32c1a84978985e222fbf796368e.jpg" alt="FDM Printing" width="400" height="180">
           <div class="topic-info"><h3>FDM Printing</h3><p>Guides and tips for fused deposition modeling.</p></div>
         </a>
         <a href="/resin-printing" class="topic-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/resin-printing-I7st9yk4n4vbkFBwISOJtVMCr15drj.png" alt="Resin Printing" width="400" height="180">
+          <img src="https://s.alicdn.com/@sc02/kf/A33859822d7d0436899f85d870708dd3aC.jpg" alt="Resin Printing" width="400" height="180">
           <div class="topic-info"><h3>Resin Printing</h3><p>SLA, MSLA, and DLP resin printing tutorials.</p></div>
         </a>
         <a href="/filaments" class="topic-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/filaments-H33kCfmRwDwBrP0Ne5QfCtYC6rniRX.png" alt="Filaments and Materials" width="400" height="180">
+          <img src="https://s.alicdn.com/@sc02/kf/Ab4d3735ea43349c2aba99db0f36ddce4c.jpg" alt="Filaments and Materials" width="400" height="180">
           <div class="topic-info"><h3>Filaments &amp; Materials</h3><p>PLA, PETG, ABS, TPU, and specialty filaments.</p></div>
         </a>
         <a href="/slicer-software" class="topic-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/slicer-software-MMxasa9pDWj3yHHz0PM2GcJQWiBFNG.png" alt="Slicer Software" width="400" height="180">
+          <img src="https://s.alicdn.com/@sc02/kf/A7fe28d1acd6e4dbb824e220fee8acbae9.jpg" alt="Slicer Software" width="400" height="180">
           <div class="topic-info"><h3>Slicer &amp; Software</h3><p>Master Cura, PrusaSlicer, and Bambu Studio.</p></div>
         </a>
         <a href="/3d-modeling" class="topic-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/3d-modeling-UFQST1P0vLtVlWt0yr4Z0Y1GMpL1ZK.png" alt="3D Modeling" width="400" height="180">
+          <img src="https://s.alicdn.com/@sc02/kf/Ae03b67c16b624df1949b9cdaef2ca231z.jpg" alt="3D Modeling" width="400" height="180">
           <div class="topic-info"><h3>3D Modeling &amp; Design</h3><p>CAD tutorials and design-for-print tips.</p></div>
         </a>
         <a href="/printer-reviews" class="topic-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/homepage/layercraftlog/printer-reviews-hU2truay4wgcob84HOOwNoR12oIhjb.png" alt="Printer Reviews" width="400" height="180">
+          <img src="https://s.alicdn.com/@sc02/kf/A4dd2a444f2e841819cd0da5eaa4cf6b7J.jpg" alt="Printer Reviews" width="400" height="180">
           <div class="topic-info"><h3>Printer Reviews</h3><p>In-depth reviews across all price points.</p></div>
         </a>
       </div>
@@ -185,29 +185,29 @@ export const HOME_HTML = `
     <div class="container">
       <h2 class="section-title">Latest <span>Articles</span></h2>
       <div class="articles-grid">
-        <a href="/fdm-printing/nozzle-temp-calibration-pressure-advance" class="article-card">
-          <div class="card-img" style="background:linear-gradient(135deg,#f97316 0%,#1e293b 100%)"></div>
-          <div class="card-body"><span class="card-cat">FDM Printing</span><h3>Getting Perfect First Layers Every Time</h3></div>
+        <a href="/fdm-printing/are-enclosed-fdm-printers-better-for-printing-abs" class="article-card">
+          <img class="card-img" src="https://s.alicdn.com/@sc02/kf/A3e0d838aa41147aba33d962a83b99cfbL.jpg" alt="Enclosed FDM Printers Best for ABS">
+          <div class="card-body"><span class="card-cat">FDM Printing</span><h3>Enclosed FDM Printers: Best for ABS? (2024 Buyer's Guide)</h3></div>
         </a>
-        <a href="/resin-printing/resin-wash-residue-fluorescent-tracer" class="article-card">
-          <div class="card-img" style="background:linear-gradient(135deg,#06b6d4 0%,#1e293b 100%)"></div>
-          <div class="card-body"><span class="card-cat">Resin Printing</span><h3>Choosing the Right Resin for Miniatures</h3></div>
+        <a href="/resin-printing/are-resin-printer-prints-fragile-after-curing" class="article-card">
+          <img class="card-img" src="https://s.alicdn.com/@sc02/kf/Ad2789a7de0af4adb9ee700dc6aa9ecf77.jpg" alt="Resin Printer Prints Fragile After Curing">
+          <div class="card-body"><span class="card-cat">Resin Printing</span><h3>Are Resin Printer Prints Fragile After Curing?</h3></div>
         </a>
-        <a href="/filaments/abs-acetone-vapor-bath-voc-emission-levels" class="article-card">
-          <div class="card-img" style="background:linear-gradient(135deg,#f97316 0%,#06b6d4 100%)"></div>
-          <div class="card-body"><span class="card-cat">Filaments</span><h3>PETG vs PLA: A Practical Comparison</h3></div>
+        <a href="/filaments/are-abs-filament-prints-resistant-to-uv-degradation" class="article-card">
+          <img class="card-img" src="https://s.alicdn.com/@sc02/kf/A6bbf2d30f0e144a997e243e8f139fd53f.jpg" alt="ABS Filament UV Resistance">
+          <div class="card-body"><span class="card-cat">Filaments</span><h3>ABS Filament UV Resistance: The Truth Behind the Myth</h3></div>
         </a>
-        <a href="/slicer-software/klipper-input-shaping-slicing-constraints" class="article-card">
-          <div class="card-img" style="background:linear-gradient(135deg,#1e293b 0%,#06b6d4 100%)"></div>
-          <div class="card-body"><span class="card-cat">Slicer &amp; Software</span><h3>PrusaSlicer Advanced Settings Guide</h3></div>
+        <a href="/slicer-software/are-3d-printer-enclosures-compatible-with-all-printer-sizes" class="article-card">
+          <img class="card-img" src="https://s.alicdn.com/@sc02/kf/Ac9040e76746d451e9383d7da5ffb3a6aj.jpg" alt="3D Printer Enclosures Size Compatibility">
+          <div class="card-body"><span class="card-cat">Slicer &amp; Software</span><h3>3D Printer Enclosures: Size Compatibility Guide</h3></div>
         </a>
-        <a href="/3d-modeling/fusion360-cam-wall-thickness-toolpath" class="article-card">
-          <div class="card-img" style="background:linear-gradient(135deg,#06b6d4 0%,#f97316 100%)"></div>
-          <div class="card-body"><span class="card-cat">3D Modeling</span><h3>Fusion 360 for 3D Printing Beginners</h3></div>
+        <a href="/3d-modeling/are-there-3d-design-software-tools-for-creating-custom-jewelry" class="article-card">
+          <img class="card-img" src="https://s.alicdn.com/@sc02/kf/A497a28f7643c4165b92f21fcf93802fdM.jpg" alt="3D Design Software for Custom Jewelry">
+          <div class="card-body"><span class="card-cat">3D Modeling</span><h3>Best 3D Design Software for Custom Jewelry (2024)</h3></div>
         </a>
-        <a href="/printer-reviews/prusa-mk4-door-flex-chamber-stability" class="article-card">
-          <div class="card-img" style="background:linear-gradient(135deg,#1e293b 0%,#f97316 100%)"></div>
-          <div class="card-body"><span class="card-cat">Printer Reviews</span><h3>Best Budget FDM Printers Under $300</h3></div>
+        <a href="/printer-reviews/are-there-large-format-3d-printer-kits-for-bigger-prints" class="article-card">
+          <img class="card-img" src="https://s.alicdn.com/@sc02/kf/Afdb17b88ad9a40c194e7455b7017f44bG.jpg" alt="Large Format 3D Printer Kits">
+          <div class="card-body"><span class="card-cat">Printer Reviews</span><h3>Large Format 3D Printer Kits: Big Prints, Real Results</h3></div>
         </a>
       </div>
     </div>
@@ -218,35 +218,35 @@ export const HOME_HTML = `
       <h2 class="section-title">Meet Our <span>Authors</span></h2>
       <div class="authors-grid">
         <a href="/author/alex-mercer" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/alex-mercer-5jLWCMSxCzvjjVKlqNBzxcQ1noSYM1.png" alt="Alex Mercer" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/A91a7f5ee38764428b8a34018955898b4B.jpg" alt="Alex Mercer" width="80" height="80">
           <h4>Alex Mercer</h4><p>FDM Specialist</p>
         </a>
         <a href="/author/maya-chen" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/maya-chen-LFxHtLBUlLqn6ynD8wJ1g43Y74E5vw.png" alt="Maya Chen" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/A40ac6c8261284c1e9cb04f4e56c8503ch.jpg" alt="Maya Chen" width="80" height="80">
           <h4>Maya Chen</h4><p>Resin Expert</p>
         </a>
         <a href="/author/james-worth" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/james-worth-ahp2vwuy7cvmJJOwXzIAbts2aQspIf.png" alt="James Worth" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/A95d7dbfc41e84390bbaa3f746110fb52K.jpg" alt="James Worth" width="80" height="80">
           <h4>James Worth</h4><p>Materials Scientist</p>
         </a>
         <a href="/author/sofia-reyes" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/sofia-reyes-i2oMe04nZEBeSl7D6SF2kzZ6y3fbT1.png" alt="Sofia Reyes" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/Ad51919fed3a241d08a499b06d0c9a5e7F.jpg" alt="Sofia Reyes" width="80" height="80">
           <h4>Sofia Reyes</h4><p>3D Designer</p>
         </a>
         <a href="/author/daniel-park" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/daniel-park-9kIVuvqEGctaeyv3tZHiN2ISv0s6RP.png" alt="Daniel Park" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/A22d6ee5d5e804c739faafcf765dad124x.jpg" alt="Daniel Park" width="80" height="80">
           <h4>Daniel Park</h4><p>Slicer Expert</p>
         </a>
         <a href="/author/emma-taylor" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/emma-taylor-wY57tg22o0PVVrS4dz7QMPM0SSqV9S.png" alt="Emma Taylor" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/A82106d03c1df4246afe67f3c2d98837b8.jpg" alt="Emma Taylor" width="80" height="80">
           <h4>Emma Taylor</h4><p>Reviewer</p>
         </a>
         <a href="/author/ryan-walsh" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/ryan-walsh-VXEM9TjGcqiwH0SLmcWXuwocOkRhtb.png" alt="Ryan Walsh" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/Afda85eebf23442b8b5a9cd8d17a9e468r.jpg" alt="Ryan Walsh" width="80" height="80">
           <h4>Ryan Walsh</h4><p>DIY Maker</p>
         </a>
         <a href="/author/lisa-zhang" class="author-card">
-          <img src="https://9bwbxubcyu3vbaiq.public.blob.vercel-storage.com/authors/layercraftlog/lisa-zhang-cu6MtGw4MuVH8lRzPayqss2zDN0iIY.png" alt="Lisa Zhang" width="80" height="80">
+          <img src="https://s.alicdn.com/@sc02/kf/A51d5a20635514ba3af03148251ff2c32J.jpg" alt="Lisa Zhang" width="80" height="80">
           <h4>Lisa Zhang</h4><p>Industrial Specialist</p>
         </a>
       </div>
