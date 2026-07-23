@@ -3,6 +3,7 @@ export const HOME_HTML = `
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+<link rel="icon" href="/icon.png?v=2" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LayerCraftLog — Your 3D Printing Resource Hub</title>
   <meta name="description" content="Expert guides, reviews, and tutorials for FDM, resin, and industrial 3D printing. From filament choices to slicer tips.">
