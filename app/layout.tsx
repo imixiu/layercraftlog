@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { siteConfig } from "@/lib/site-config";
 
 export const metadata: Metadata = {
+  verification: { other: { "msvalidate.01": "C396E990" } },
   title: siteConfig.title,
   description: siteConfig.description,
   alternates: {
